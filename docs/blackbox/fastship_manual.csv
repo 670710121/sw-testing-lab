@@ -1,0 +1,17 @@
+﻿TC,weight_kg,distance_km,member,expected_baht,technique
+TC01,0.5,30,VIP,42.5,Pairwise
+TC02,0.5,120,Regular,95.0,Pairwise
+TC03,0.5,300,None,150.0,Pairwise
+TC04,0.5,600,VIP,212.5,Pairwise
+TC05,3.0,30,Regular,95.0,Pairwise
+TC06,3.0,120,None,150.0,Pairwise
+TC07,3.0,300,VIP,170.0,Pairwise
+TC08,3.0,600,Regular,285.0,Pairwise
+TC09,7.0,30,None,200.0,Pairwise
+TC10,7.0,120,VIP,212.5,Pairwise
+TC11,7.0,300,Regular,285.0,Pairwise
+TC12,7.0,600,None,400.0,Pairwise
+TC13,15.0,30,VIP,297.5,Pairwise
+TC14,15.0,120,Regular,380.0,Pairwise
+TC15,15.0,300,None,450.0,Pairwise
+TC16,15.0,600,VIP,467.5,Pairwise
